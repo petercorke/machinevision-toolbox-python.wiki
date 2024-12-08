@@ -1,4 +1,4 @@
-Newish architectures such as Apple ARM processors ("apple silicon") may not be supported for the following packages running on older versions of Python.  The 3-dimensional matrix of packages, operating system and Python version is complicated!
+Newish architectures such as Apple ARM processors ("apple silicon") may not be supported for the following packages running on older versions of Python.  The 3-dimensional matrix of packages x operating system x Python version is complicated!
  
 # Numpy
 
